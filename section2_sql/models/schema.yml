@@ -1,0 +1,25 @@
+# I've created these tests based off indicators in the tables found in the README file
+models:
+  - name: dim_customers
+    data_tests:
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: fact_orders
+    data_tests:
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+      - name: status
+        data_tests:
+          - accepted_values:
+              values: ['completed', 'returned', 'pending']
+      # This is the generic test I created to check for positive values in the total_amount column
+      - name: total_amount
+        data_tests:
+          - positive_values

@@ -1,0 +1,27 @@
+[project]
+name = "junior-data-engineer-assessment"
+version = "0.1.0"
+description = "Unified environment for Python, SQL, and PHP assessment tasks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    # --- Section 1: Python Pipeline ---
+    "requests>=2.31.0",      # API requests
+    "pandas>=2.2.0",        # Data transformation & CSV handling
+    "pyyaml>=6.0.1",        # Config management
+    "python-dotenv>=1.0.1", # API key security
+
+    # --- Section 2: SQL Support ---
+    "sqlfluff>=3.0.0",      # A linter to ensure your .sql files are "production-grade"
+    
+    # --- Section 3: PHP/Data Support ---
+    "json5>=0.9.25",        # To help validate the nested JSON for the PHP task
+]
+
+[tool.uv]
+managed = true
+package = false
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+
+# Secrets
+.env
+
+# Logs and Data
+section1_python/logs/
+section1_python/data/
+section1_python/config.yml
+
+section2_python/seeds/
+
+section3/orders.json
